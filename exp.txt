@@ -1,0 +1,31 @@
+start with npm init -y
+install telegraf package
+npm i telegraf
+
+import telegraf
+const {Telegraf}=require('telegraf')
+Telegraf is the constructor they had implemented we are using it
+
+telegram bot_token=8882786988:AAHca0UCZjZ25VswiilIdv9GJGnzkCFJezM
+
+initialize a constructor
+
+let bot=new Telegraf(telegram bot_token='8882786988:AAHca0UCZjZ25VswiilIdv9GJGnzkCFJezM')
+
+
+if we type /start in the bot
+
+bot.start((ctx) => {
+    ctx.reply('Hi I am a bot 🤖');
+});
+
+
+if we type /about
+bot.command('about', (ctx) => {
+    ctx.replyWithHTML(
+        '<b>PVP Siddhartha Institute Of Technology is committed to academic excellence.</b>'
+    );
+});
+
+to launch
+bot.launch()
